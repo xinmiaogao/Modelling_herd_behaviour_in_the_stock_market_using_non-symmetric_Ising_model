@@ -36,7 +36,7 @@ if rand <= p
         AcceptProb = NaN;
         return;
     end
-    idx = randi([1,length(Row)]);
+    idx = randi(length(Row));
     RowToFlip = Row(idx);
     ColToFlip = Col(idx);
     OutputGrid(RowToFlip,ColToFlip) = -OutputGrid(RowToFlip,ColToFlip);
@@ -53,7 +53,7 @@ else
         AcceptProb = NaN;
         return;
     end
-    idx = randi([1,length(Row)]);
+    idx = randi(length(Row));
     RowToFlip = Row(idx);
     ColToFlip = Col(idx);
     OutputGrid(RowToFlip,ColToFlip) = -OutputGrid(RowToFlip,ColToFlip);
