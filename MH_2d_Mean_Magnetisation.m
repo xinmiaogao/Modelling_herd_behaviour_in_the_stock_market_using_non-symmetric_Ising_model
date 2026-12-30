@@ -1,4 +1,4 @@
-%Set up initial conditions
+%Set the initial conditions
 Temperatures = logspace(-1,3,100);
 BurnIn = 10000;
 Samples = 50000;
