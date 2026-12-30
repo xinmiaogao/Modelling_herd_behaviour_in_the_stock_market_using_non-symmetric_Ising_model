@@ -89,7 +89,7 @@ end
 
 %Plotting
 figure;
-semilogx(Temperatures,MeanProbs,'LineWidth',2);
+semilogx(Temperatures,MeanProbs,'blue','LineWidth',2);
 xlabel('Temperatures','FontSize',15);
 ylabel('Mean Acceptance Probabilities','FontSize',15);
 grid on
