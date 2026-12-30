@@ -90,7 +90,7 @@ for i = 1:length(Temperatures)
 end
 
 %Plotting
-hold on;
+figure;
 semilogx(Temperatures,MeanMags,'red','LineWidth',2);
 xlabel('Temperatures','FontSize',14);
 ylabel('Mean Magnetisations','FontSize',14);
