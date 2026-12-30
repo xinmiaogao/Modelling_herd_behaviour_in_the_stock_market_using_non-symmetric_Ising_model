@@ -1,0 +1,1 @@
+# Modelling_herd_behaviour_in_the_stock_market_using_non-symmetric_Ising_model
